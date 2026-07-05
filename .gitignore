@@ -1,0 +1,7 @@
+# Editor / OS
+.DS_Store
+.idea/
+*.swp
+
+# Local authoring notes — not part of the published lessons
+CLAUDE.md
